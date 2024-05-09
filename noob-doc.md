@@ -4,7 +4,7 @@
 
 ## Detailed user guide
 > Click the link below to go to the more noob friendly step by step documentation
-* noob friendly docs [**🧩 here**](./noob-doc.md)
+* **noob friendly docs** [**🧩 here**](./noob-doc.md)
 
 ## Quick developer guide
 > If you are a developer you can follow this quick set up guide here
