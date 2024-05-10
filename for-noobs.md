@@ -27,6 +27,7 @@ Here you will find all the steps needed to set-up your first discord bot with th
 > Let's rename the `.env.example` file to `.env` and fill in the required information.
 
 ![Rename](./img/rename-env.png) ![Fill](./img/fill-env.png)
+
 *See how to get this values [**here**](https://www.youtube.com/watch?v=aI4OmIbkJH8)*
 
 ## 😉 Step 5
