@@ -1,4 +1,4 @@
 ## Navigation
-* [*Home*](home.md)
-* [*For noobs*](noobs.md)
-* [*Common errors*](common-erros.md)
+* [***Home***](home)
+* [***For noobs***](for-noobs)
+* [***Common errors***](common-erros)
