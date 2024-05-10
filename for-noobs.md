@@ -19,7 +19,7 @@ Here you will find all the steps needed to set-up your first discord bot with th
 ![Extract](./img/extract-repo.png)
 
 ## 🧩 Step 3
-> Open the folder in your favorite code editor. I recommend **Visual Studio Code**.
+> Open the folder in your favorite code editor. I recommend [**Visual Studio Code**](https://code.visualstudio.com/).
 
 ![Open](./img/open-vsc.png)
 
