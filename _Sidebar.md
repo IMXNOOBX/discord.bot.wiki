@@ -1,4 +1,4 @@
 ## Navigation
 * [***Home***](home)
 * [***For noobs***](for-noobs)
-* [***Common errors***](common-erros)
+* [***Common errors***](common-errors)
