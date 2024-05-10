@@ -16,5 +16,5 @@
 There you go, quick **5** step guide to start working on your own discord bot
 
 ## Table of contents
-1. [Common Errors](./Common%20Errors.md)
-2. [Docs For noobs](./Noobs.md)
+1. [Docs For noobs](for-noobs.md)
+2. [Common Errors](common-errors.md)
